@@ -4,7 +4,12 @@
 
 ## Setup JAVA_HOME
 1. Open the Terminal application
-2. Enter the command /usr/libexec/java_home -V to list the current options for java_home
+2. Enter the command:
+
+`` /usr/libexec/java_home -V 
+``
+
+  to list the current options for java_home
 2a. take note of the version of the virtual machine ("VM") you'll like to set as the default VM
 3. Open the file ~/.zshrc in a text editor
 4. Add the line:
